@@ -1,0 +1,3118 @@
+{
+  "data": {
+    "vehicleDetailsView": {
+      "__typename": "VehicleDetailsView",
+      "adTargetingParameters": [
+        {
+          "key": "bodystyle",
+          "value": "SUV"
+        },
+        {
+          "key": "dlid",
+          "value": "553"
+        },
+        {
+          "key": "fuel_type",
+          "value": "Gasoline"
+        },
+        {
+          "key": "make",
+          "value": "jeep"
+        },
+        {
+          "key": "make_slug",
+          "value": "jeep"
+        },
+        {
+          "key": "miles",
+          "value": "0_15000"
+        },
+        {
+          "key": "model",
+          "value": "grandcherokee"
+        },
+        {
+          "key": "model_slug",
+          "value": "grand_cherokee"
+        },
+        {
+          "key": "price",
+          "value": "45000_47500"
+        },
+        {
+          "key": "vin",
+          "value": "1C4RJHBR5TC191528"
+        },
+        {
+          "key": "year",
+          "value": "2026"
+        }
+      ],
+      "analyticsContext": {
+        "__typename": "AnalyticsContext",
+        "context": "{\"dealer_dma\":\"\",\"fuel_type\":\"Gasoline\",\"free_report\":null,\"bodystyle\":\"SUV\",\"seller_id\":null,\"prequalify_status\":\"never_applied\",\"cpo_package\":null,\"attribution_type\":\"isa\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"price_badge\":null,\"vhr_source\":null,\"sponsored_type\":\"inventory_ad\",\"clean_title\":null,\"dealer_zip\":null,\"partner_name\":\"\",\"open_recall\":null,\"ship_price\":null,\"page_features\":[\"pq\",\"ph\",\"ciq\"],\"cpo_indicator\":false,\"exterior_color\":\"Baltic Gray Metallic Clearcoat\",\"canonical_mmty\":\"Jeep:Grand Cherokee:Limited:2026\",\"dealer_name\":\"Sherman Dodge Chrysler Jeep RAM\",\"upsells\":[\"similar_vehicles\",\"paid_inventory\"],\"ad_stock_type\":\"new\",\"cat\":\"suv_midsize\",\"vin\":\"1C4RJHBR5TC191528\",\"vertical_position\":\"\",\"personal_use_only\":null,\"canonical_mmt\":\"Jeep:Grand Cherokee:Limited\",\"feature_flags\":{\"shopper_cx_20260309_free_vhr\":true,\"shopper_cx_20251007_ciq_disable_one_click_lead_creation\":true,\"shoppercx_20251118_lead_form_dealer_location\":true,\"shoppercx_20260422_lead_form_reveal\":false,\"shopper_cx_20250804_generic_dni_button\":true,\"shopper_cx_20251218_feature_check_and_connect\":false,\"tx_feature_features_and_specs\":true,\"mobile_20260220_shopper_resource_module\":true,\"media_20250610_twin_bed_module\":true,\"shopper_cx_20250423_ciq_module_vdp_foundation\":true,\"shopper_cx_20250519_oem_link_module\":true,\"shopper_cx_20250602_consumer_reviews\":true,\"shopper_cx_20250602_incentives_module\":true,\"shopper_cx_20250616_incentives_module_banner\":true,\"shopper_cx_20260615_accutelligence_card\":false,\"shopper_cx_20250618_deal_gauge\":true,\"shopper_cx_20250730_price_history_module\":true,\"shopper_cx_20250805_advanced_dealers_info\":true,\"shopper_cx_20251024_new_financing_section\":true,\"shopper_cx_20260109_new_financing_section_cta_panels_offers\":false,\"shopper_cx_20251120_show_other_dealers_in_listings_carousel\":true,\"shopper_cx_20251226_transparent_pricing_module\":true,\"shopper_cx_20260130_payment_calculator_module\":true,\"shopper_cx_20260325_obfuscate_dni_phone_number\":true,\"shoppercx_20260129_carsons_takes\":false,\"shopper_cx_20260316_async_modules\":false,\"shopper_cx_20260317_instant_offer_tile_in_finance_section\":true,\"shopper_cx_20260323_carsons_dealer_profile_summary\":true,\"carson_20260421_vdp_carson_conversational\":false},\"customer_id\":\"553\",\"delivery_type\":null,\"photo_count\":10,\"no_accidents\":null,\"mileage\":\"5\",\"stock_type\":\"New\",\"model\":\"Grand Cherokee\",\"interior_color\":\"Global Black\",\"experimentation\":{\"cars-marketplace-aavdp-test\":\"control\",\"cars-marketplace-carsontakevdp\":\"control\",\"marketplace_vdp_lead_form_reveal\":\"control\",\"mp_cars-31969_vdp_drive_in_ad\":\"control\",\"shoppercx_CARS-27904_slim_lead_form_V1\":\"control\"},\"badges\":[],\"is_canary_eligible\":true,\"search_instance_id\":null,\"drivetrain\":\"Four-wheel Drive\",\"stock_sub\":\"\",\"year\":\"2026\",\"private_seller\":\"\",\"trim\":\"Limited\",\"price\":\"45803\",\"msrp\":\"50580\",\"make\":\"Jeep\",\"single_owner\":null,\"seller_type\":\"dealership\"}",
+        "fingerprint": "vehicleDetails"
+      },
+      "callToActionButtons": [
+        {
+          "__typename": "Button",
+          "buttonVariant": "PRIMARY",
+          "displayLabel": "Call",
+          "enabled": true,
+          "onClickInteractions": [
+            {
+              "__typename": "AnalyticsInteraction",
+              "payload": "{\"trid\":\"6b4c6889-ab16-4a73-8d1b-95fb9559123c\",\"dni_correlation_id\":\"fc732191-8c72-4bc4-a408-631c8118059c\",\"sourcePage\":\"VDP\"}"
+            },
+            {
+              "__typename": "DniInteraction",
+              "dniCorrelationData": "{\"trid\":\"6b4c6889-ab16-4a73-8d1b-95fb9559123c\",\"dni_correlation_id\":\"fc732191-8c72-4bc4-a408-631c8118059c\",\"sourcePage\":\"VDP\"}",
+              "fallbackNumber": "8665912791",
+              "listingId": "c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+            }
+          ],
+          "prefixIcon": null,
+          "suffixIcon": null
+        },
+        {
+          "__typename": "Button",
+          "buttonVariant": "HERO",
+          "displayLabel": "Check availability",
+          "enabled": true,
+          "onClickInteractions": [
+            {
+              "__typename": "AnalyticsInteraction",
+              "payload": "{\"trid\":\"9ruaadb35uSe6LHmLFBKDU\",\"action_type\":\"contactSeller\"}"
+            },
+            {
+              "__typename": "OpenLeadFormInteraction",
+              "action": "openLeadForm"
+            }
+          ],
+          "prefixIcon": null,
+          "suffixIcon": null
+        }
+      ],
+      "mobileTitle": "2026 Jeep Grand Cherokee Limited",
+      "modules": [
+        {
+          "__typename": "GalleryModule",
+          "adStockType": "new",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"3b9L5hABVqGana1AR5KUPX\"}",
+            "fingerprint": "gallery"
+          },
+          "galleryBody": null,
+          "galleryMedia": [
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":0,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/-Z4opeiB3Rggb62aMI6xiNWe7f4.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":1,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/a3HzFB77QJcLw11GeUGXnvtUH3A.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":2,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/HKIVK3wDX0q3w0Tn9tyqHeSTTKU.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":3,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/Re7K6NhSBVFUzcsubMUmLcCTh5Y.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":4,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/KC6WOsCcxlT9V9l-eMn0s18SvF4.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":5,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/jZSe35iK66H3c2sswL8SBfDHd4I.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":6,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/jZE8hZXf0OvGOTqPUsurKug0tc0.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":7,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/VrDUrjhrJn84ICgs69xy1SxlZsk.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":8,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/oZy55mWdmZCZLPSdjVqvZKL_YG4.jpg"
+            },
+            {
+              "altText": "Baltic Gray Metallic Clearcoat 2026 Jeep Grand Cherokee Limited",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"index\":9,\"type\":\"image\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"bMDr9c9box3F7WxeX6yLj3\"}",
+                "fingerprint": "galleryMediaItem"
+              },
+              "type": "IMAGE",
+              "url": "https://platform.cstatic-images.com/xxlarge/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/wrdi5jOVyNUwU4tiNAmVpjJYZW8.jpg"
+            }
+          ],
+          "galleryTitle": null
+        },
+        {
+          "__typename": "VehicleTitleModule",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{}",
+            "fingerprint": ""
+          },
+          "title": "New 2026 Jeep Grand Cherokee Limited"
+        },
+        {
+          "__typename": "PriceAndLocationModule"
+        },
+        {
+          "__typename": "PriceOverviewModule",
+          "additionalText": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "MSRP",
+                "textStyle": "medium"
+              },
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": " ",
+                "textStyle": "medium"
+              },
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "$50,580",
+                "textStyle": "medium"
+              }
+            ]
+          },
+          "badges": [],
+          "monthlyPayment": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/car-loan-calculator/?apr=7.0&price=45803&down_payment=0&trade_in_value=0&sales_tax=10.25&term_months=72"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "priceAndLocation - monthlyPaymentLinkClick"
+                  }
+                ],
+                "text": "$861",
+                "textStyle": "medium"
+              },
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": " Est. monthly payment",
+                "textStyle": "medium"
+              }
+            ]
+          },
+          "monthlyPaymentIcon": "calculator-variant",
+          "price": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "$45,803",
+                "textStyle": "h3_title"
+              }
+            ]
+          },
+          "priceDrop": null,
+          "shippableListingData": null
+        },
+        {
+          "__typename": "PriceDetailsModule",
+          "dealGauge": null,
+          "priceHistory": {
+            "__typename": "PriceHistoryModule",
+            "disclaimer": {
+              "__typename": "Text",
+              "textSnippets": [
+                {
+                  "__typename": "TextSnippet",
+                  "fontColor": "grey_70",
+                  "onClickInteractions": [],
+                  "text": "Total price amount is based on price change information provided by the seller.",
+                  "textStyle": "xsmall"
+                }
+              ]
+            },
+            "header": {
+              "__typename": "DatumIcon",
+              "datumIcon": "chart-line",
+              "datumIconColor": null,
+              "datumIconFontColor": null,
+              "datumIconTextStyle": "h3_title",
+              "datumIconValue": "Price history"
+            },
+            "subHeader": {
+              "__typename": "Text",
+              "textSnippets": [
+                {
+                  "__typename": "TextSnippet",
+                  "fontColor": "black",
+                  "onClickInteractions": [],
+                  "text": "$4,777",
+                  "textStyle": "medium_bold"
+                },
+                {
+                  "__typename": "TextSnippet",
+                  "fontColor": "grey_80",
+                  "onClickInteractions": [],
+                  "text": " below original listed price",
+                  "textStyle": "medium"
+                }
+              ]
+            },
+            "table": [
+              {
+                "__typename": "PriceHistoryRow",
+                "change": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "arrow-down",
+                  "datumIconColor": "mint_50",
+                  "datumIconFontColor": "mint_50",
+                  "datumIconTextStyle": "medium",
+                  "datumIconValue": "$777"
+                },
+                "date": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "03/17/26",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "price": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "$45,803",
+                      "textStyle": "medium"
+                    }
+                  ]
+                }
+              },
+              {
+                "__typename": "PriceHistoryRow",
+                "change": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "arrow-up",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": "medium",
+                  "datumIconValue": "$180"
+                },
+                "date": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "03/09/26",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "price": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "$46,580",
+                      "textStyle": "medium"
+                    }
+                  ]
+                }
+              },
+              {
+                "__typename": "PriceHistoryRow",
+                "change": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "arrow-down",
+                  "datumIconColor": "mint_50",
+                  "datumIconFontColor": "mint_50",
+                  "datumIconTextStyle": "medium",
+                  "datumIconValue": "$4,180"
+                },
+                "date": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "01/27/26",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "price": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "$46,400",
+                      "textStyle": "medium"
+                    }
+                  ]
+                }
+              },
+              {
+                "__typename": "PriceHistoryRow",
+                "change": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "tag-outline",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": "medium",
+                  "datumIconValue": "Listed"
+                },
+                "date": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "01/23/26",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "price": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "$50,580",
+                      "textStyle": "medium"
+                    }
+                  ]
+                }
+              }
+            ],
+            "tableColumnLabels": [
+              {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Date",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Change",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Price",
+                    "textStyle": "medium"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "__typename": "LeadForm",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{\"module\":\"leadForm\",\"parent\":\"VDP\",\"trid\":\"fsbNYo5TM2vz56Ts6GYPSo\"}",
+            "fingerprint": "leadForm - VDP"
+          },
+          "elements": [
+            {
+              "__typename": "Stack",
+              "alignItems": "START",
+              "customGap": 12,
+              "direction": "HORIZONTAL",
+              "gap": null,
+              "items": [
+                {
+                  "__typename": "TextDisplay",
+                  "navigationLinks": [],
+                  "text": "Sherman Dodge Chrysler Jeep RAM",
+                  "textStyle": "body"
+                },
+                {
+                  "__typename": "Rating",
+                  "action": null,
+                  "rating": 4.4,
+                  "size": "MEDIUM",
+                  "variant": "compact"
+                }
+              ],
+              "justifyContent": null,
+              "wrap": false
+            },
+            {
+              "__typename": "Text",
+              "textSnippets": [
+                {
+                  "__typename": "TextSnippet",
+                  "fontColor": "black",
+                  "onClickInteractions": [],
+                  "text": "Skokie, IL (12 mi)",
+                  "textStyle": "medium"
+                }
+              ]
+            },
+            {
+              "__typename": "TextEntry",
+              "error": null,
+              "heading": "First name",
+              "hint": "First name",
+              "key": "first_name",
+              "maxLength": 60,
+              "minLength": 0,
+              "readonly": false,
+              "required": true,
+              "textValue": null,
+              "visible": true
+            },
+            {
+              "__typename": "TextEntry",
+              "error": null,
+              "heading": "Last name",
+              "hint": "Last name",
+              "key": "last_name",
+              "maxLength": 60,
+              "minLength": 0,
+              "readonly": false,
+              "required": true,
+              "textValue": null,
+              "visible": true
+            },
+            {
+              "__typename": "TextEntry",
+              "error": null,
+              "heading": "Email",
+              "hint": "Email",
+              "key": "email",
+              "maxLength": 120,
+              "minLength": 0,
+              "readonly": false,
+              "required": true,
+              "textValue": null,
+              "visible": true
+            },
+            {
+              "__typename": "TextEntry",
+              "error": null,
+              "heading": "Phone",
+              "hint": "Phone (optional)",
+              "key": "phone",
+              "maxLength": 15,
+              "minLength": 0,
+              "readonly": false,
+              "required": false,
+              "textValue": null,
+              "visible": true
+            },
+            {
+              "__typename": "TextEntry",
+              "error": null,
+              "heading": "Comments",
+              "hint": "Message",
+              "key": "comments",
+              "maxLength": 1400,
+              "minLength": 0,
+              "readonly": false,
+              "required": true,
+              "textValue": "I'd like to know if the New 2026 Jeep Grand Cherokee Limited you have listed on Cars.com for $45,803 is still available.",
+              "visible": true
+            },
+            {
+              "__typename": "FormActionElement",
+              "actionElement": {
+                "__typename": "SubmitButton",
+                "actionInputs": [],
+                "actionLabel": "Check availability",
+                "actionTarget": "cars://createLead",
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"destination\":\"cars://createLead\",\"trid\":\"5wynuW26CwdWpgJqVDiAb6\"}",
+                  "fingerprint": "actionElement - submit"
+                },
+                "buttonAction": "submit",
+                "prefixIcon": null,
+                "suffixIcon": null
+              }
+            },
+            {
+              "__typename": "TextDisplay",
+              "navigationLinks": [
+                {
+                  "__typename": "NavigateLink",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"variant\":\"dealer\",\"trid\":\"cbd54e2c-f506-4632-9f12-d05bfdf4a4b3\"}",
+                    "fingerprint": "navigationLink - leadFormDisclaimer"
+                  },
+                  "destination": "https://mobile.www.cars.com/about/privacy/",
+                  "linkAction": "navigate",
+                  "linkLength": 14,
+                  "linkPosition": 193
+                }
+              ],
+              "text": "By clicking here, you authorize Cars.com and its sellers/partners to contact you by text/calls which may include marketing and be by autodialer. Calls may be prerecorded. You also agree to our Privacy Notice. Consent is not required to purchase goods/services.",
+              "textStyle": "detail"
+            },
+            {
+              "__typename": "CoordinateElement",
+              "keyLatitude": "latitude",
+              "keyLongitude": "longitude"
+            },
+            {
+              "__typename": "DeviceInsights",
+              "key": "auxiliary_data"
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "dealer_id",
+              "value": "aa7fa8db-24d7-5c2e-ac98-697c36b1b897"
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "lead_form_surface",
+              "value": "inline"
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "listing_id",
+              "value": "c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "origination_source",
+              "value": null
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "postal_code",
+              "value": "60606"
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "seller_type",
+              "value": "dealer"
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "shipping_cost",
+              "value": null
+            },
+            {
+              "__typename": "ServerInput",
+              "key": "sponsored_type",
+              "value": "inventory_ad"
+            }
+          ],
+          "moduleName": "lead_form",
+          "title": "Contact seller"
+        },
+        {
+          "__typename": "AdUnitModule",
+          "adSizeLayout": {
+            "adSizes": [
+              {
+                "height": 50,
+                "width": 320
+              }
+            ],
+            "fluid": true
+          },
+          "adUnitPath": "/6427/droid.shop/new.vdp/inline.10",
+          "fingerprint": "/6427/droid.shop/new.vdp/inline.10-c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+        },
+        {
+          "__typename": "FeaturesAndSpecsModule",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{}",
+            "fingerprint": ""
+          },
+          "basics": [
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": "humidity-low",
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Baltic Gray Metallic Clearcoat",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Baltic Gray Metallic Clearcoat"
+              },
+              "label": "exterior color"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": "humidity-low",
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Global Black",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Global Black"
+              },
+              "label": "interior color"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": "ev-station",
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Gasoline",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Gasoline"
+              },
+              "label": "fuel type"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": "engine",
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Hurricane 2L I-4 port/direct injection, DOHC, intercooled turbo,",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Hurricane 2L I-4 port/direct injection, DOHC, intercooled turbo,"
+              },
+              "label": "engine"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": "gauge",
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "19-26",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "19-26"
+              },
+              "label": "mpg"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": "power-train",
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Four-wheel Drive",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Four-wheel Drive"
+              },
+              "label": "drivetrain"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": "car-shift-pattern",
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Automatic",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Automatic"
+              },
+              "label": "transmission"
+            }
+          ],
+          "header": "Features & specs",
+          "popover": {
+            "analyticsContext": {
+              "__typename": "AnalyticsContext",
+              "context": "{\"trid\":\"b184e4be-0fc1-4973-befb-9e10e385fc96\"}",
+              "fingerprint": "actionElement - allFeatures"
+            },
+            "highlights": [
+              {
+                "header": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "shimmer",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "Convenience"
+                },
+                "items": [
+                  "Adaptive Cruise Control",
+                  "Heated Seats",
+                  "Heated Steering Wheel",
+                  "Keyless Entry",
+                  "Keyless Start",
+                  "Navigation System",
+                  "Power Liftgate",
+                  "Remote Start"
+                ]
+              },
+              {
+                "header": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "multimedia",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "Entertainment"
+                },
+                "items": [
+                  "Android Auto®",
+                  "Apple CarPlay®",
+                  "Bluetooth®",
+                  "USB Port",
+                  "WiFi Hotspot"
+                ]
+              },
+              {
+                "header": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "car-side",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "Exterior"
+                },
+                "items": [
+                  "Alloy Wheels",
+                  "Sunroof/Moonroof"
+                ]
+              },
+              {
+                "header": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "seatbelt",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "Safety"
+                },
+                "items": [
+                  "Automatic Emergency Braking",
+                  "Backup Camera",
+                  "Blind Spot Monitor",
+                  "Brake Assist",
+                  "LED Headlights",
+                  "Lane Departure Warning",
+                  "Rear Cross Traffic Alert",
+                  "Stability Control"
+                ]
+              },
+              {
+                "header": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "car-seat",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "Seating"
+                },
+                "items": [
+                  "Leather Seats",
+                  "Memory Seat"
+                ]
+              },
+              {
+                "header": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "format-list-checks",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "Additional popular features"
+                },
+                "items": [
+                  "headlight control - auto highbeam",
+                  "Premium Sound System",
+                  "parking distance sensors",
+                  "parking assistance",
+                  "front cross traffic alert",
+                  "traffic sign recognition",
+                  "collision warning system",
+                  "dynamic steering",
+                  "autonomous drive"
+                ]
+              }
+            ],
+            "label": "See all features & specs",
+            "title": "Features & specs"
+          },
+          "subheader": "VIN: 1C4RJHBR5TC191528 / Stock #: 262589",
+          "vehicleReportLink": null
+        },
+        {
+          "__typename": "FinancingSectionModule",
+          "disclaimers": [
+            {
+              "__typename": "Text",
+              "textSnippets": [
+                {
+                  "__typename": "TextSnippet",
+                  "fontColor": "grey_70",
+                  "onClickInteractions": [],
+                  "text": "Not all customers will qualify. All decisions related to submission of consumer's credit application, assignment of financing agreement, and available lenders are at sole discretion of the dealer. Cars.com is not an automobile dealer or a lender, and will not render a credit decision.",
+                  "textStyle": "xsmall"
+                }
+              ]
+            }
+          ],
+          "financeOptions": [
+            {
+              "__typename": "FinanceOption",
+              "backgroundColor": "mint_10",
+              "body": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "No credit impact. Real offers. Real payments — all available before you visit the dealership.",
+                    "textStyle": "small"
+                  }
+                ]
+              },
+              "button": {
+                "__typename": "Button",
+                "buttonVariant": "PRIMARY",
+                "displayLabel": "Get prequalified",
+                "enabled": true,
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/c164ad2f-7737-402c-a9e2-ff852fcd11e6/shopper-financing/"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "ciqmodule - get_prequalified"
+                  }
+                ],
+                "prefixIcon": null,
+                "suffixIcon": "arrow-right"
+              },
+              "onViewInteractions": [
+                {
+                  "__typename": "AnalyticsInteraction",
+                  "payload": "ciqmodule - get_prequalified"
+                }
+              ],
+              "title": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Get prequalified in minutes",
+                    "textStyle": "medium_bold"
+                  }
+                ]
+              }
+            }
+          ],
+          "financingHeader": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "Finance & buying options",
+                "textStyle": "h3_title"
+              }
+            ]
+          }
+        },
+        {
+          "__typename": "AdUnitModule",
+          "adSizeLayout": {
+            "adSizes": [
+              {
+                "height": 250,
+                "width": 300
+              }
+            ],
+            "fluid": true
+          },
+          "adUnitPath": "/6427/droid.shop/new.vdp/inline.20",
+          "fingerprint": "/6427/droid.shop/new.vdp/inline.20-c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+        },
+        {
+          "__typename": "SellersNotesModule",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{\"trid\":\"nZepAZoRvTeFX5cqQLdF6M\"}",
+            "fingerprint": "viewability - sellersNotes"
+          },
+          "externalDealerVdpLink": {
+            "__typename": "Button",
+            "buttonVariant": "TEXT",
+            "displayLabel": "See vehicle on dealership website",
+            "enabled": true,
+            "onClickInteractions": [
+              {
+                "__typename": "AnalyticsInteraction",
+                "payload": "click - dealerVDPDeeplink"
+              },
+              {
+                "__typename": "NavigateInteraction",
+                "destination": "https://www.shermandodge.com/2026/Jeep/Grand-Cherokee/1C4RJHBR5TC191528/?utm_medium=referral&utm_source=cars.com&utm_campaign=cars.com_VDP_deeplink"
+              }
+            ],
+            "prefixIcon": null,
+            "suffixIcon": "arrow-top-right"
+          },
+          "header": "Seller's notes",
+          "value": "Thank you for choosing Sherman Dodge Chrysler Jeep, this Baltic Gray Metallic Clearcoat 2026 Jeep Grand CherokeeLimited is a great choice! Checkout the following: City19/HWY 26 2.0L HURRICANE 4 TURBO ENGINE W/ESS, 8-SPEED AUTOMATIC (880RE) TRANSMISSION, QUICK ORDER PACKAGE 2CE LIMITED, 20'' X 8.5'' GLOSS BLACK PAINTED ALUMINUM WHEELS, 265/50R20 PERFORMANCE A/S TIRES, BALTIC GRAY METALLIC CLEARCOAT, GLOBAL BLACK, CAPRI LEATHERETTE SEATS, LIMITED ALTITUDE PACKAGE, DUAL-PANE PANORAMIC SUNROOF, FRONT LICENSE PLATE BRACKET <h4 class=''vc_build_package_name''>Limited Altitude Package ($2,595 value)</h4><ul class=''vc_build_package_item_list''><li>Dual-Pane Panoramic Sunroof</li><li>Exterior Accents Dark Neutral Metallic</li><li>Delete Limited Badge</li><li>265/50R20 Performance A/S Tires</li><li>20'' X 8.5'' Gloss Black Painted Aluminum Wheels</li></ul><h4 class=''vc_build_package_name''>Quick Order Package 2CE Limited</h4><ul class=''vc_build_package_item_list''></ul> <h4 class=''vc_build_feature_name''>Comfort</h4><ul class=''vc_build_feature_item_list''><li> Heated steering wheel - A warm touch. Trying to drive with bulky winter gloves on isn't always easy. Keep your hands warm in cold temperatures so you can ditch the mitts and get a firm grip with this heated steering wheel.</li></ul><h4 class=''vc_build_feature_name''>Convenience</h4><ul class=''vc_build_feature_item_list''><li> Power open and close liftgate - On-demand access. When your arms are full of cargo, the last thing you want to do is set it all down just to open the liftgate, then pick it all back up to load it in. By remotely opening and closing, power liftgate lets you skip straight to the loading. It also eliminates the awkward stretch to reach up for the liftgate to close it. Load and go with power open and close liftgate.</li><li> Keyfob engine start control - Get an early start. Remotely start your vehicle's engine from the key fob, ensuring your ride is ready to go when you get in. Now you can stay comfortable inside while your vehicle gets comfortable outside, thanks to Keyfob engine start control.</li></ul><h4 class=''vc_build_feature_name''>Safety and Security</h4><ul class=''vc_build_feature_item_list''><li> Blind spot warning - Protect your blind side. You checked the mirror, looked over your shoulder and still nearly collided with the car next to you. Blind spot warning alerts you to the presence of a vehicle to your sides or rear so you know if you're about to make an unsafe lane change. Replace fear and uncertainty with confidence and safety with blind spot warning.</li></ul><h4 class=''vc_build_feature_name''>Technology and Telematics</h4><ul class=''vc_build_feature_item_list''><li> Voice activated integrated navigation system - A to B made easy! Whether it's an errand or a road trip, the voice activated integrated navigation system will guide you to your destination. No more bulky, impossible-to-fold maps, and no more stopping to ask for directions. Just tell it where you want to go, and the voice activated integrated navigation system shows you the right way.</li></ul> We are minutes from Downtown Chicago. An estimated 20 minute drive from O'hare Airport and 30 minutes from Midway Airport. We offer More Than Just Friendly Service. Please contact us today for your custom tailored rate and payment. Out of state buyers are responsible for all state county city taxes and fees as well as title/registration fees in the state that the vehicle will be registered. *Dealer is not responsible for pricing errors on 3rd party websites* ***Plus Tax ,Title and License*** Pricing is subject to change without notice. ALL PRICES EXCLUDE TAXES, TITLE, LICENSE AND DOCUMENTATION FEES, Electronic Filing Fee and an Out of State Drive Away Tag if applicable. Price does not include: $1000 handling fee for out of state purchasers. It is the customer's sole responsibility to verify the accuracy of the prices and equipment with the Sherman Dodge. NEW CAR PRICES INCLUDE Applic ALL PRICES EXCLUDE TAXES, TITLE, LICENSE AND DOCUMENTATION FEES. NEW CAR PRICES INCLUDE Applicable MANUFACTURER REBATES, INCENTIVES AND CASH BACK OFFERS. MANUFACTURER RESERVES THE RIGHT TO CHANGE INCENTIVES WITHOUT NOTICE. NOT ALL REBATES ARE COMPATIBLE WITH MANUFACTURER'S SPECIAL APR. PROGRAMS.Residency restrictions apply."
+        },
+        {
+          "__typename": "CalculatorModule"
+        },
+        {
+          "__typename": "CalculatorLiteModule",
+          "calculatorHeader": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "Estimate payments",
+                "textStyle": "h3_title"
+              }
+            ]
+          },
+          "calculatorLink": {
+            "__typename": "Button",
+            "buttonVariant": "PRIMARY",
+            "displayLabel": "Calculate",
+            "enabled": true,
+            "onClickInteractions": [
+              {
+                "__typename": "NavigateInteraction",
+                "destination": "https://mobile.www.cars.com/car-loan-calculator/?apr=7.0&price=45803&down_payment=0&trade_in_value=0&sales_tax=10.25&term_months=72"
+              }
+            ],
+            "prefixIcon": null,
+            "suffixIcon": null
+          },
+          "calculatorMonthlyPayment": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "$861/mo*",
+                "textStyle": "xlarge_bold"
+              }
+            ]
+          },
+          "description": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "Use the calculator tool to estimate your monthly payment.",
+                "textStyle": "medium"
+              }
+            ]
+          },
+          "monthlyPaymentDisclaimer": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "Based on 7.0% APR*",
+                "textStyle": "small"
+              }
+            ]
+          }
+        },
+        {
+          "__typename": "DealersInfoModule"
+        },
+        {
+          "__typename": "DealersInfoBasicModule",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{\"trid\":\"shcD42m91n44wVg4zYGsUd\"}",
+            "fingerprint": "dealersInfoBasic"
+          },
+          "dealershipName": {
+            "__typename": "Text",
+            "textSnippets": [
+              {
+                "__typename": "TextSnippet",
+                "fontColor": "black",
+                "onClickInteractions": [],
+                "text": "Sherman Dodge Chrysler Jeep RAM",
+                "textStyle": "medium"
+              }
+            ]
+          },
+          "externalVdpLink": null,
+          "header": "Sherman Dodge Chrysler Jeep RAM",
+          "hours": {
+            "__typename": "DealerHoursDisplay",
+            "currentStatus": "Opens 9am",
+            "dailyHours": [
+              {
+                "__typename": "DatumDisplay",
+                "displayIcon": null,
+                "displayText": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "9am - 8pm",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "displayValue": {
+                  "__typename": "DisplayValue",
+                  "links": [],
+                  "text": "9am - 8pm"
+                },
+                "label": "Monday"
+              },
+              {
+                "__typename": "DatumDisplay",
+                "displayIcon": null,
+                "displayText": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "9am - 8pm",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "displayValue": {
+                  "__typename": "DisplayValue",
+                  "links": [],
+                  "text": "9am - 8pm"
+                },
+                "label": "Tuesday"
+              },
+              {
+                "__typename": "DatumDisplay",
+                "displayIcon": null,
+                "displayText": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "9am - 8pm",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "displayValue": {
+                  "__typename": "DisplayValue",
+                  "links": [],
+                  "text": "9am - 8pm"
+                },
+                "label": "Wednesday"
+              },
+              {
+                "__typename": "DatumDisplay",
+                "displayIcon": null,
+                "displayText": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "9am - 8pm",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "displayValue": {
+                  "__typename": "DisplayValue",
+                  "links": [],
+                  "text": "9am - 8pm"
+                },
+                "label": "Thursday"
+              },
+              {
+                "__typename": "DatumDisplay",
+                "displayIcon": null,
+                "displayText": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "9am - 8pm",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "displayValue": {
+                  "__typename": "DisplayValue",
+                  "links": [],
+                  "text": "9am - 8pm"
+                },
+                "label": "Friday"
+              },
+              {
+                "__typename": "DatumDisplay",
+                "displayIcon": null,
+                "displayText": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "9am - 7pm",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "displayValue": {
+                  "__typename": "DisplayValue",
+                  "links": [],
+                  "text": "9am - 7pm"
+                },
+                "label": "Saturday"
+              },
+              {
+                "__typename": "DatumDisplay",
+                "displayIcon": null,
+                "displayText": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Closed",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "displayValue": {
+                  "__typename": "DisplayValue",
+                  "links": [],
+                  "text": "Closed"
+                },
+                "label": "Sunday"
+              }
+            ],
+            "icon": "clock-outline",
+            "isOpen": false
+          },
+          "listingsCarousel": {
+            "__typename": "ListingsCarouselModule",
+            "analyticsContext": {
+              "__typename": "AnalyticsContext",
+              "context": "{\"dealer_id\":\"aa7fa8db-24d7-5c2e-ac98-697c36b1b897\",\"trid\":\"12b6eDESW9CL56hiuSr3jj\"}",
+              "fingerprint": "listingsCarousel"
+            },
+            "carouselDisclaimer": null,
+            "header": "You might also like",
+            "listingCards": [
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"d657a633-e5f8-42c2-a5af-08f87dbbf667\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"d657a633-e5f8-42c2-a5af-08f87dbbf667\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2025 Jeep Grand Cherokee Limited",
+                "footer": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "gauge",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "5 mi"
+                },
+                "header": "$46,595",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2025 Jeep Grand Cherokee Limited",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/e3a2eae2-c60f-4f1a-bd96-ee3ed686a565/26dd01b6-624c-4b15-951a-2f49afd81020/ELl_CMKOuC7nUBNYKSLY0pLsoTw.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/e3a2eae2-c60f-4f1a-bd96-ee3ed686a565/26dd01b6-624c-4b15-951a-2f49afd81020/ELl_CMKOuC7nUBNYKSLY0pLsoTw.jpg"
+                },
+                "listingId": "d657a633-e5f8-42c2-a5af-08f87dbbf667",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/d657a633-e5f8-42c2-a5af-08f87dbbf667/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"d657a633-e5f8-42c2-a5af-08f87dbbf667\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":1}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"d657a633-e5f8-42c2-a5af-08f87dbbf667\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":1}"
+                  }
+                ]
+              },
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"ac5a267e-a851-4b07-ac5e-2f4abdb30ea7\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"ac5a267e-a851-4b07-ac5e-2f4abdb30ea7\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2025 Jeep Grand Cherokee Laredo",
+                "footer": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "gauge",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "5 mi"
+                },
+                "header": "$47,545",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2025 Jeep Grand Cherokee Laredo",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/color_matched_stock_photos/60bdb4ab-f8a2-4478-9c74-38ac42b0b3db/13c14987-1716-4b60-96e0-7089076f343a.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/color_matched_stock_photos/60bdb4ab-f8a2-4478-9c74-38ac42b0b3db/13c14987-1716-4b60-96e0-7089076f343a.jpg"
+                },
+                "listingId": "ac5a267e-a851-4b07-ac5e-2f4abdb30ea7",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/ac5a267e-a851-4b07-ac5e-2f4abdb30ea7/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"ac5a267e-a851-4b07-ac5e-2f4abdb30ea7\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":2}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"ac5a267e-a851-4b07-ac5e-2f4abdb30ea7\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":2}"
+                  }
+                ]
+              },
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"eddc57a7-cb3f-40fe-b9ae-8a3d51618d47\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"eddc57a7-cb3f-40fe-b9ae-8a3d51618d47\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2025 Jeep Grand Cherokee Limited",
+                "footer": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "gauge",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "5 mi"
+                },
+                "header": "$48,595",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2025 Jeep Grand Cherokee Limited",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/e3a2eae2-c60f-4f1a-bd96-ee3ed686a565/6fe51786-f314-490e-80d6-5438c6dd11dc/q5WD81hWST2SrOOXRxcaOxa_Iiw.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/e3a2eae2-c60f-4f1a-bd96-ee3ed686a565/6fe51786-f314-490e-80d6-5438c6dd11dc/q5WD81hWST2SrOOXRxcaOxa_Iiw.jpg"
+                },
+                "listingId": "eddc57a7-cb3f-40fe-b9ae-8a3d51618d47",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/eddc57a7-cb3f-40fe-b9ae-8a3d51618d47/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"eddc57a7-cb3f-40fe-b9ae-8a3d51618d47\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":3}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"eddc57a7-cb3f-40fe-b9ae-8a3d51618d47\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":3}"
+                  }
+                ]
+              },
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"482c7872-aab9-4348-9b72-9111c67883c0\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"482c7872-aab9-4348-9b72-9111c67883c0\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2026 Honda Ridgeline RTL",
+                "footer": null,
+                "header": "$45,545",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2026 Honda Ridgeline RTL",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/6588226f-8b6a-41b9-b4a2-2778f9d90a8c/KgUd7brnMBk-xmYuJxQmGPM3kfc.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/6588226f-8b6a-41b9-b4a2-2778f9d90a8c/KgUd7brnMBk-xmYuJxQmGPM3kfc.jpg"
+                },
+                "listingId": "482c7872-aab9-4348-9b72-9111c67883c0",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/482c7872-aab9-4348-9b72-9111c67883c0/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"482c7872-aab9-4348-9b72-9111c67883c0\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":4}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"482c7872-aab9-4348-9b72-9111c67883c0\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":4}"
+                  }
+                ]
+              },
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"dfb24c08-48bd-4971-a04a-d71a73416a6e\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"dfb24c08-48bd-4971-a04a-d71a73416a6e\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2026 Honda Ridgeline RTL",
+                "footer": null,
+                "header": "$45,545",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2026 Honda Ridgeline RTL",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/e86d9075-2d42-42be-9929-be959ca4f263/dM3t6B0LHsoZjsiuosNASCj7u3c.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/e86d9075-2d42-42be-9929-be959ca4f263/dM3t6B0LHsoZjsiuosNASCj7u3c.jpg"
+                },
+                "listingId": "dfb24c08-48bd-4971-a04a-d71a73416a6e",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/dfb24c08-48bd-4971-a04a-d71a73416a6e/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"dfb24c08-48bd-4971-a04a-d71a73416a6e\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":5}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"dfb24c08-48bd-4971-a04a-d71a73416a6e\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":5}"
+                  }
+                ]
+              },
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"f5df98c1-b385-4c3f-976a-b6afb8480ef1\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"f5df98c1-b385-4c3f-976a-b6afb8480ef1\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2026 Honda Ridgeline RTL",
+                "footer": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "gauge",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "3 mi"
+                },
+                "header": "$45,340",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2026 Honda Ridgeline RTL",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/05ac2466-8e52-4851-88c7-f7ce4c40c73a/4xwuBz3mvBqEBazS81gLKKuq35I.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/05ac2466-8e52-4851-88c7-f7ce4c40c73a/4xwuBz3mvBqEBazS81gLKKuq35I.jpg"
+                },
+                "listingId": "f5df98c1-b385-4c3f-976a-b6afb8480ef1",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/f5df98c1-b385-4c3f-976a-b6afb8480ef1/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"f5df98c1-b385-4c3f-976a-b6afb8480ef1\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":6}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"f5df98c1-b385-4c3f-976a-b6afb8480ef1\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":6}"
+                  }
+                ]
+              },
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"c1c4495b-1b6e-4935-9269-e57d7f674bbd\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"c1c4495b-1b6e-4935-9269-e57d7f674bbd\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2026 Honda Ridgeline RTL",
+                "footer": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "gauge",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "4 mi"
+                },
+                "header": "$45,090",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2026 Honda Ridgeline RTL",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/621c3095-4f1f-40d8-8578-6a06cea0c8eb/CzzERztboff28b4qs8SPqLeY9HI.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/621c3095-4f1f-40d8-8578-6a06cea0c8eb/CzzERztboff28b4qs8SPqLeY9HI.jpg"
+                },
+                "listingId": "c1c4495b-1b6e-4935-9269-e57d7f674bbd",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/c1c4495b-1b6e-4935-9269-e57d7f674bbd/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"c1c4495b-1b6e-4935-9269-e57d7f674bbd\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":7}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"c1c4495b-1b6e-4935-9269-e57d7f674bbd\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":7}"
+                  }
+                ]
+              },
+              {
+                "__typename": "ListingCard",
+                "accessory": {
+                  "__typename": "SaveListing",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"action\":\"save\",\"listing_id\":\"1d66b5b8-c9ab-473f-aa77-c8340e324e01\"}",
+                    "fingerprint": "actionElement - saveListing"
+                  },
+                  "isSaved": false
+                },
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{\"listing_id\":\"1d66b5b8-c9ab-473f-aa77-c8340e324e01\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\"}",
+                  "fingerprint": "listingCard"
+                },
+                "body": "New 2026 Honda Ridgeline RTL",
+                "footer": {
+                  "__typename": "DatumIcon",
+                  "datumIcon": "gauge",
+                  "datumIconColor": null,
+                  "datumIconFontColor": null,
+                  "datumIconTextStyle": null,
+                  "datumIconValue": "4 mi"
+                },
+                "header": "$45,090",
+                "image": {
+                  "__typename": "MediaElement",
+                  "altText": "New 2026 Honda Ridgeline RTL",
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{}",
+                    "fingerprint": ""
+                  },
+                  "darkModeUrl": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/e4f5c67d-34d9-4148-9b15-a2fee33bfb01/35v9abJ7ZeUXP5Ee1i5ftugeFpo.jpg",
+                  "onClickInteractions": [],
+                  "type": "image",
+                  "url": "https://platform.cstatic-images.com/in/v2/c13912d9-e144-422d-9787-1dacb674b0b7/e4f5c67d-34d9-4148-9b15-a2fee33bfb01/35v9abJ7ZeUXP5Ee1i5ftugeFpo.jpg"
+                },
+                "listingId": "1d66b5b8-c9ab-473f-aa77-c8340e324e01",
+                "onClickInteractions": [
+                  {
+                    "__typename": "NavigateInteraction",
+                    "destination": "https://mobile.www.cars.com/vehicledetail/1d66b5b8-c9ab-473f-aa77-c8340e324e01/?attribution_type=isa"
+                  },
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"1d66b5b8-c9ab-473f-aa77-c8340e324e01\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":8}"
+                  }
+                ],
+                "onViewInteractions": [
+                  {
+                    "__typename": "AnalyticsInteraction",
+                    "payload": "{\"listing_id\":\"1d66b5b8-c9ab-473f-aa77-c8340e324e01\",\"trid\":\"wvmkv4rbAm8ts2vuLYmCaz\",\"position_in_carousel\":8}"
+                  }
+                ]
+              }
+            ],
+            "onViewInteractions": [
+              {
+                "__typename": "AnalyticsInteraction",
+                "payload": "{\"dealer_id\":\"aa7fa8db-24d7-5c2e-ac98-697c36b1b897\",\"listing_ids\":[\"d657a633-e5f8-42c2-a5af-08f87dbbf667\",\"ac5a267e-a851-4b07-ac5e-2f4abdb30ea7\",\"eddc57a7-cb3f-40fe-b9ae-8a3d51618d47\",\"482c7872-aab9-4348-9b72-9111c67883c0\",\"dfb24c08-48bd-4971-a04a-d71a73416a6e\",\"f5df98c1-b385-4c3f-976a-b6afb8480ef1\",\"c1c4495b-1b6e-4935-9269-e57d7f674bbd\",\"1d66b5b8-c9ab-473f-aa77-c8340e324e01\"]}"
+              }
+            ],
+            "seeAll": {
+              "__typename": "NavigateButton",
+              "actionInputs": [],
+              "actionLabel": "See all recommendations",
+              "actionTarget": "https://mobile.www.cars.com/shopping/results/?makes=jeep&models=jeep-grand_cherokee",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"dealer_id\":\"aa7fa8db-24d7-5c2e-ac98-697c36b1b897\",\"trid\":\"g9QF5Q6SmjanitDKH7Va3p\"}",
+                "fingerprint": "navigateButton - listingsCarousel"
+              },
+              "buttonAction": "navigate",
+              "prefixIcon": null,
+              "suffixIcon": "arrow-right"
+            }
+          },
+          "map": {
+            "__typename": "MapDisplay",
+            "analyticsContext": {
+              "__typename": "AnalyticsContext",
+              "context": "{\"trid\":\"578fda3cd3f35cb756fe\"}",
+              "fingerprint": "dealerInfoMap"
+            },
+            "info": {
+              "__typename": "MapInfo",
+              "address": {
+                "__typename": "Address",
+                "city": "Skokie",
+                "state": "IL",
+                "streetAddress": "7601 Skokie Blvd",
+                "zipCode": "60077"
+              },
+              "coordinates": {
+                "__typename": "Coordinates",
+                "latitude": 42.01951,
+                "longitude": -87.74697
+              }
+            }
+          },
+          "mapLink": {
+            "__typename": "MapLink",
+            "analyticsContext": {
+              "__typename": "AnalyticsContext",
+              "context": "{\"dealer_id\":\"aa7fa8db-24d7-5c2e-ac98-697c36b1b897\",\"trid\":\"GQNaIwTjOkVvXwp29yTsgz\"}",
+              "fingerprint": "dealerInfoMapLink"
+            },
+            "displayValue": "7601 Skokie Blvd, Skokie, IL 60077",
+            "icon": "map-marker-outline",
+            "mapAddress": {
+              "__typename": "MapDisplay",
+              "analyticsContext": null,
+              "info": {
+                "__typename": "MapInfo",
+                "address": {
+                  "__typename": "Address",
+                  "city": "Skokie",
+                  "state": "IL",
+                  "streetAddress": "7601 Skokie Blvd",
+                  "zipCode": "60077"
+                },
+                "coordinates": {
+                  "__typename": "Coordinates",
+                  "latitude": 42.01951,
+                  "longitude": -87.74697
+                }
+              }
+            }
+          },
+          "phone": {
+            "__typename": "Button",
+            "buttonVariant": "PRIMARY",
+            "displayLabel": "Call now",
+            "enabled": true,
+            "onClickInteractions": [
+              {
+                "__typename": "AnalyticsInteraction",
+                "payload": "{\"trid\":\"fe6cb9ca-04d8-42d6-91df-86cc9808034c\",\"dni_correlation_id\":\"10b251a0-aaec-4b58-8b42-22f4585343bc\",\"sourcePage\":\"VDP\"}"
+              },
+              {
+                "__typename": "DniInteraction",
+                "dniCorrelationData": "{\"trid\":\"fe6cb9ca-04d8-42d6-91df-86cc9808034c\",\"dni_correlation_id\":\"10b251a0-aaec-4b58-8b42-22f4585343bc\",\"sourcePage\":\"VDP\"}",
+                "fallbackNumber": "8665912791",
+                "listingId": "c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+              }
+            ],
+            "prefixIcon": "phone-outline",
+            "suffixIcon": null
+          },
+          "rating": {
+            "__typename": "Rating",
+            "action": {
+              "__typename": "NavigateButton",
+              "actionInputs": [],
+              "actionLabel": "2,020 reviews",
+              "actionTarget": "https://mobile.www.cars.com/dealers/553/sherman-dodge-chrysler-jeep-ram/#Reviews",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{\"trid\":\"8nr3uUfV5LBjo3WyAqPxpY\"}",
+                "fingerprint": "click-vdp-to-dpp-reviews"
+              },
+              "buttonAction": "vdp-to-dpp-reviews",
+              "prefixIcon": null,
+              "suffixIcon": null
+            },
+            "rating": 4.4,
+            "size": "MEDIUM",
+            "variant": "compact"
+          },
+          "tooltip": null,
+          "website": {
+            "__typename": "DatumDisplay",
+            "displayIcon": "web",
+            "displayText": {
+              "__typename": "Text",
+              "textSnippets": [
+                {
+                  "__typename": "TextSnippet",
+                  "fontColor": "black",
+                  "onClickInteractions": [
+                    {
+                      "__typename": "NavigateInteraction",
+                      "destination": "https://www.shermandodge.com/?utm_medium=referral&utm_source=cars.com&utm_campaign=cars.com_VDP_referral"
+                    }
+                  ],
+                  "text": "Visit dealership website",
+                  "textStyle": "medium"
+                }
+              ]
+            },
+            "displayValue": {
+              "__typename": "DisplayValue",
+              "links": [
+                {
+                  "__typename": "InlineLink",
+                  "actionTarget": null,
+                  "analyticsContext": {
+                    "__typename": "AnalyticsContext",
+                    "context": "{\"trid\":\"4hpElSzGy410VHLs1AkcIg\",\"data_meta_conversion_click_intent_id\":\"meta-conversion-vdp-external-site-inventory-link-click\"}",
+                    "fingerprint": "actionElement - viewDealershipWebsite"
+                  },
+                  "destinationUrl": "https://www.shermandodge.com/?utm_medium=referral&utm_source=cars.com&utm_campaign=cars.com_VDP_referral",
+                  "length": 0,
+                  "location": 0
+                }
+              ],
+              "text": "Visit dealership website"
+            },
+            "label": "Visit dealership website"
+          }
+        },
+        {
+          "__typename": "IncentivesModule",
+          "analyticsContext": null,
+          "header": "Special 2026 Jeep Grand Cherokee Limited offers",
+          "incentiveBanner": {
+            "__typename": "IncentiveBanner",
+            "badge": {
+              "__typename": "Badge",
+              "analyticsContext": {
+                "__typename": "AnalyticsContext",
+                "context": "{}",
+                "fingerprint": ""
+              },
+              "badgeIcon": "currency-usd",
+              "badgeValue": "Financing",
+              "badgeVariant": "benefit",
+              "explainer": null
+            },
+            "body": {
+              "__typename": "Text",
+              "textSnippets": [
+                {
+                  "__typename": "TextSnippet",
+                  "fontColor": "black",
+                  "onClickInteractions": [],
+                  "text": "Compare all financing bank rates for the 2026 Jeep Grand Cherokee Limited",
+                  "textStyle": "medium"
+                }
+              ]
+            },
+            "incentiveBannerPopover": {
+              "label": "Financing",
+              "offerGroups": [
+                {
+                  "bestRate": "5.97% for 0-60 months",
+                  "expirationDate": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "rose_70",
+                        "onClickInteractions": [],
+                        "text": "Expires 06/01/2026",
+                        "textStyle": "xsmall"
+                      }
+                    ]
+                  },
+                  "header": "US Bank US APR Rates",
+                  "helperText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "grey_60",
+                        "onClickInteractions": [],
+                        "text": "Contact the dealer for details",
+                        "textStyle": "xsmall"
+                      }
+                    ]
+                  },
+                  "otherRates": [
+                    "6.5% for 61-72 months",
+                    "6.81% for 73-84 months"
+                  ],
+                  "subheader": "Other rates"
+                },
+                {
+                  "bestRate": "6.24% for 1-66 months",
+                  "expirationDate": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "rose_70",
+                        "onClickInteractions": [],
+                        "text": "Expires 06/01/2026",
+                        "textStyle": "xsmall"
+                      }
+                    ]
+                  },
+                  "header": "Communication FCU US APR Rates",
+                  "helperText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "grey_60",
+                        "onClickInteractions": [],
+                        "text": "Contact the dealer for details",
+                        "textStyle": "xsmall"
+                      }
+                    ]
+                  },
+                  "otherRates": [
+                    "6.74% for 67-78 months",
+                    "6.99% for 79-84 months"
+                  ],
+                  "subheader": "Other rates"
+                },
+                {
+                  "bestRate": "6.24% for 1-66 months",
+                  "expirationDate": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "rose_70",
+                        "onClickInteractions": [],
+                        "text": "Expires 06/01/2026",
+                        "textStyle": "xsmall"
+                      }
+                    ]
+                  },
+                  "header": "Communication FCU US APR Rates",
+                  "helperText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "grey_60",
+                        "onClickInteractions": [],
+                        "text": "Contact the dealer for details",
+                        "textStyle": "xsmall"
+                      }
+                    ]
+                  },
+                  "otherRates": [
+                    "6.74% for 67-78 months",
+                    "6.99% for 79-84 months"
+                  ],
+                  "subheader": "Other rates"
+                }
+              ]
+            },
+            "incentiveBannerPopoverTrigger": {
+              "__typename": "Button",
+              "buttonVariant": "PRIMARY",
+              "displayLabel": "Compare all financing bank rates for the 2026 Jeep Grand Cherokee Limited",
+              "enabled": true,
+              "onClickInteractions": [],
+              "prefixIcon": "arrow-right",
+              "suffixIcon": null
+            }
+          },
+          "incentiveCarousel": [
+            {
+              "__typename": "IncentiveCard",
+              "badge": {
+                "__typename": "Badge",
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{}",
+                  "fingerprint": ""
+                },
+                "badgeIcon": "human",
+                "badgeValue": "Automobility discount",
+                "badgeVariant": "default",
+                "explainer": null
+              },
+              "expirationDate": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "rose_70",
+                    "onClickInteractions": [],
+                    "text": "Expires 01/04/2027",
+                    "textStyle": "xsmall"
+                  }
+                ]
+              },
+              "header": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "$1,000",
+                    "textStyle": "xlarge_bold"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": " ",
+                    "textStyle": "large"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Stellantis US Driveability / Automobility Program - 38CP31/38CR31/38CS31/38CT31",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "incentiveCardPopover": {
+                "disclaimerBody": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Residents residing in qualifying regions of the United States listed in the BUSINESS CENTER BOUNDARIES section. Residency restrictions may apply. Program compatibility is available in DealerCONNECT.",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "disclaimerLabel": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Disclaimer",
+                      "textStyle": "medium_bold"
+                    }
+                  ]
+                },
+                "label": "Automobility discount"
+              },
+              "incentiveCardPopoverTrigger": {
+                "__typename": "Button",
+                "buttonVariant": "PRIMARY",
+                "displayLabel": "See details",
+                "enabled": true,
+                "onClickInteractions": [],
+                "prefixIcon": null,
+                "suffixIcon": null
+              },
+              "subheader": "Best cash offer on Jeep Grand Cherokee 2026 Limited 4x4 SUV"
+            },
+            {
+              "__typename": "IncentiveCard",
+              "badge": {
+                "__typename": "Badge",
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{}",
+                  "fingerprint": ""
+                },
+                "badgeIcon": "shield-star",
+                "badgeValue": "First responder",
+                "badgeVariant": "default",
+                "explainer": null
+              },
+              "expirationDate": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "rose_70",
+                    "onClickInteractions": [],
+                    "text": "Expires 01/04/2027",
+                    "textStyle": "xsmall"
+                  }
+                ]
+              },
+              "header": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "$500",
+                    "textStyle": "xlarge_bold"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": " ",
+                    "textStyle": "large"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Stellantis US First Responder Bonus Consumer Cash",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "incentiveCardPopover": {
+                "disclaimerBody": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Eligible consumers include: Police Officer, Sheriff/Sheriffs Deputy, Correctional officer, State Trooper, Federal Law Enforcement Officer, Career Firefighter, Volunteer Firefighter, EMT and Paramedic. The vehicle sale or lease must be registered in either the name of the eligible participant or registered in the name of an immediate family member living in the same household. Program compatibility is available in DealerCONNECT.",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "disclaimerLabel": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Disclaimer",
+                      "textStyle": "medium_bold"
+                    }
+                  ]
+                },
+                "label": "First responder"
+              },
+              "incentiveCardPopoverTrigger": {
+                "__typename": "Button",
+                "buttonVariant": "PRIMARY",
+                "displayLabel": "See details",
+                "enabled": true,
+                "onClickInteractions": [],
+                "prefixIcon": null,
+                "suffixIcon": null
+              },
+              "subheader": "First Responders bonus cash on Jeep Grand Cherokee 2026 Limited 4x4 SUV"
+            },
+            {
+              "__typename": "IncentiveCard",
+              "badge": {
+                "__typename": "Badge",
+                "analyticsContext": {
+                  "__typename": "AnalyticsContext",
+                  "context": "{}",
+                  "fingerprint": ""
+                },
+                "badgeIcon": "medal",
+                "badgeValue": "Government",
+                "badgeVariant": "default",
+                "explainer": null
+              },
+              "expirationDate": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "rose_70",
+                    "onClickInteractions": [],
+                    "text": "Expires 01/04/2027",
+                    "textStyle": "xsmall"
+                  }
+                ]
+              },
+              "header": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "$500",
+                    "textStyle": "xlarge_bold"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": " ",
+                    "textStyle": "large"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Stellantis US Military Program",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "incentiveCardPopover": {
+                "disclaimerBody": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Eligible consumers include: active military, active military reserve, retired military (honorably discharged), and retired military reserve (honorably discharged). Honorably discharged veterans within 12 months of discharge date, and 100% disabled veterans are eligible. Eligible branches of the military are: Army, Navy, Air Force, Marines, Coast Guard, National Guard, Public Health Service Commissioned Corps and National Oceanic and Atmospheric Administration Commissioned Officer Corps. Program compatibility is available in DealerCONNECT.",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                "disclaimerLabel": {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Disclaimer",
+                      "textStyle": "medium_bold"
+                    }
+                  ]
+                },
+                "label": "Government"
+              },
+              "incentiveCardPopoverTrigger": {
+                "__typename": "Button",
+                "buttonVariant": "PRIMARY",
+                "displayLabel": "See details",
+                "enabled": true,
+                "onClickInteractions": [],
+                "prefixIcon": null,
+                "suffixIcon": null
+              },
+              "subheader": "Military bonus cash on Jeep Grand Cherokee 2026 Limited 4x4 SUV"
+            }
+          ]
+        },
+        {
+          "__typename": "TwinBedModule"
+        },
+        {
+          "__typename": "ShopperResourceModule",
+          "ads": [
+            {
+              "__typename": "AdUnitModule",
+              "adSizeLayout": {
+                "adSizes": [
+                  {
+                    "height": 94,
+                    "width": 288
+                  }
+                ],
+                "fluid": false
+              },
+              "adUnitPath": "/6427/droid.shop/new.vdp/shopper.resource.1",
+              "fingerprint": "/6427/droid.shop/new.vdp/shopper.resource.1-c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+            },
+            {
+              "__typename": "AdUnitModule",
+              "adSizeLayout": {
+                "adSizes": [
+                  {
+                    "height": 94,
+                    "width": 288
+                  }
+                ],
+                "fluid": false
+              },
+              "adUnitPath": "/6427/droid.shop/new.vdp/shopper.resource.2",
+              "fingerprint": "/6427/droid.shop/new.vdp/shopper.resource.2-c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+            },
+            {
+              "__typename": "AdUnitModule",
+              "adSizeLayout": {
+                "adSizes": [
+                  {
+                    "height": 94,
+                    "width": 288
+                  }
+                ],
+                "fluid": false
+              },
+              "adUnitPath": "/6427/droid.shop/new.vdp/shopper.resource.3",
+              "fingerprint": "/6427/droid.shop/new.vdp/shopper.resource.3-c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+            }
+          ],
+          "title": "Car shopper resources"
+        },
+        {
+          "__typename": "ConsumerReviewsModule",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{\"trid\":\"5ad849f1-6397-4c97-b46f-417356ccf645\"}",
+            "fingerprint": "VIEWABILITY - consumerReview"
+          },
+          "breakdown": [
+            {
+              "__typename": "BreakdownItem",
+              "breakdownRating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 5,
+                "size": "MEDIUM",
+                "variant": "bar"
+              },
+              "breakdownText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Comfort ",
+                    "textStyle": "xsmall"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "5.0",
+                    "textStyle": "xsmall_bold"
+                  }
+                ]
+              }
+            },
+            {
+              "__typename": "BreakdownItem",
+              "breakdownRating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 5,
+                "size": "MEDIUM",
+                "variant": "bar"
+              },
+              "breakdownText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Interior ",
+                    "textStyle": "xsmall"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "5.0",
+                    "textStyle": "xsmall_bold"
+                  }
+                ]
+              }
+            },
+            {
+              "__typename": "BreakdownItem",
+              "breakdownRating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 3,
+                "size": "MEDIUM",
+                "variant": "bar"
+              },
+              "breakdownText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Performance ",
+                    "textStyle": "xsmall"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "3.0",
+                    "textStyle": "xsmall_bold"
+                  }
+                ]
+              }
+            },
+            {
+              "__typename": "BreakdownItem",
+              "breakdownRating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 2,
+                "size": "MEDIUM",
+                "variant": "bar"
+              },
+              "breakdownText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Value ",
+                    "textStyle": "xsmall"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "2.0",
+                    "textStyle": "xsmall_bold"
+                  }
+                ]
+              }
+            },
+            {
+              "__typename": "BreakdownItem",
+              "breakdownRating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 5,
+                "size": "MEDIUM",
+                "variant": "bar"
+              },
+              "breakdownText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Exterior ",
+                    "textStyle": "xsmall"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "5.0",
+                    "textStyle": "xsmall_bold"
+                  }
+                ]
+              }
+            },
+            {
+              "__typename": "BreakdownItem",
+              "breakdownRating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 1,
+                "size": "MEDIUM",
+                "variant": "bar"
+              },
+              "breakdownText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Reliability ",
+                    "textStyle": "xsmall"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "1.0",
+                    "textStyle": "xsmall_bold"
+                  }
+                ]
+              }
+            }
+          ],
+          "consumerReviews": [
+            {
+              "__typename": "Review",
+              "breakdown": [
+                {
+                  "__typename": "BreakdownItem",
+                  "breakdownRating": {
+                    "__typename": "Rating",
+                    "action": null,
+                    "rating": 5,
+                    "size": "MEDIUM",
+                    "variant": "bar"
+                  },
+                  "breakdownText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "Comfort ",
+                        "textStyle": "xsmall"
+                      },
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "5.0",
+                        "textStyle": "xsmall_bold"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "__typename": "BreakdownItem",
+                  "breakdownRating": {
+                    "__typename": "Rating",
+                    "action": null,
+                    "rating": 5,
+                    "size": "MEDIUM",
+                    "variant": "bar"
+                  },
+                  "breakdownText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "Interior ",
+                        "textStyle": "xsmall"
+                      },
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "5.0",
+                        "textStyle": "xsmall_bold"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "__typename": "BreakdownItem",
+                  "breakdownRating": {
+                    "__typename": "Rating",
+                    "action": null,
+                    "rating": 3,
+                    "size": "MEDIUM",
+                    "variant": "bar"
+                  },
+                  "breakdownText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "Performance ",
+                        "textStyle": "xsmall"
+                      },
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "3.0",
+                        "textStyle": "xsmall_bold"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "__typename": "BreakdownItem",
+                  "breakdownRating": {
+                    "__typename": "Rating",
+                    "action": null,
+                    "rating": 2,
+                    "size": "MEDIUM",
+                    "variant": "bar"
+                  },
+                  "breakdownText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "Value ",
+                        "textStyle": "xsmall"
+                      },
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "2.0",
+                        "textStyle": "xsmall_bold"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "__typename": "BreakdownItem",
+                  "breakdownRating": {
+                    "__typename": "Rating",
+                    "action": null,
+                    "rating": 5,
+                    "size": "MEDIUM",
+                    "variant": "bar"
+                  },
+                  "breakdownText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "Exterior ",
+                        "textStyle": "xsmall"
+                      },
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "5.0",
+                        "textStyle": "xsmall_bold"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "__typename": "BreakdownItem",
+                  "breakdownRating": {
+                    "__typename": "Rating",
+                    "action": null,
+                    "rating": 1,
+                    "size": "MEDIUM",
+                    "variant": "bar"
+                  },
+                  "breakdownText": {
+                    "__typename": "Text",
+                    "textSnippets": [
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "Reliability ",
+                        "textStyle": "xsmall"
+                      },
+                      {
+                        "__typename": "TextSnippet",
+                        "fontColor": "black",
+                        "onClickInteractions": [],
+                        "text": "1.0",
+                        "textStyle": "xsmall_bold"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "closeReviewRevealButton": "Hide full review",
+              "date": "02/19/2026",
+              "openReviewRevealButton": "Show full review",
+              "rating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 1,
+                "size": "MEDIUM",
+                "variant": "basic"
+              },
+              "reviewBody": "WHAT A NIGHTMARE! I bought this car 3 weeks ago after my Explorer was totalled. I originally was going to buy another Explorer however, a friend of mine has a Grand Cherokee and the seat are very comfortable (hense the 5 stars on comfort)..... im glad they are! They have come in handy while i have waited for a tow truck.... TWICE in 3 weeks. First, the wiring for the auto start stop battery went out. This time it needs a new PCM. This car is 21 days old!!! I will be selling this car ASAP. ",
+              "reviewBulletPoints": [
+                {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Purchased a ",
+                      "textStyle": "medium"
+                    },
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "New",
+                      "textStyle": "medium_bold"
+                    },
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": " car",
+                      "textStyle": "medium"
+                    }
+                  ]
+                },
+                {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Used for ",
+                      "textStyle": "medium_bold"
+                    },
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Commuting",
+                      "textStyle": "medium_bold"
+                    }
+                  ]
+                },
+                {
+                  "__typename": "Text",
+                  "textSnippets": [
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": "Does not",
+                      "textStyle": "medium_bold"
+                    },
+                    {
+                      "__typename": "TextSnippet",
+                      "fontColor": "black",
+                      "onClickInteractions": [],
+                      "text": " recommend",
+                      "textStyle": "medium"
+                    }
+                  ]
+                }
+              ],
+              "title": "WHAT A NIGHTMARE!",
+              "userAttrs": "Owns this car",
+              "userInfo": "By dallaschic405 from Fresno Ca",
+              "vehicleRating": {
+                "__typename": "Rating",
+                "action": null,
+                "rating": 1,
+                "size": "MEDIUM",
+                "variant": "basic"
+              }
+            }
+          ],
+          "header": "Consumer reviews",
+          "noReviewHeader": null,
+          "noReviewSubheader": null,
+          "overallVehicleRating": {
+            "__typename": "Rating",
+            "action": {
+              "__typename": "UnionBoxString",
+              "string": "Based on 1 reviews"
+            },
+            "rating": 1,
+            "size": "SMALL",
+            "variant": "verbose"
+          },
+          "recommended": null,
+          "reviewsHeader": "Most recent",
+          "seeAllReviewsButton": null,
+          "writeAReviewButton": {
+            "__typename": "Button",
+            "buttonVariant": "SECONDARY",
+            "displayLabel": "Write a review",
+            "enabled": true,
+            "onClickInteractions": [
+              {
+                "__typename": "AnalyticsInteraction",
+                "payload": "write_a_review_click"
+              },
+              {
+                "__typename": "NavigateInteraction",
+                "destination": "https://mobile.www.cars.com/research/jeep-grand_cherokee-2026/write-a-review/"
+              }
+            ],
+            "prefixIcon": "pencil",
+            "suffixIcon": null
+          }
+        },
+        {
+          "__typename": "AdUnitModule",
+          "adSizeLayout": {
+            "adSizes": [
+              {
+                "height": 50,
+                "width": 320
+              }
+            ],
+            "fluid": true
+          },
+          "adUnitPath": "/6427/droid.shop/new.vdp/inline.30",
+          "fingerprint": "/6427/droid.shop/new.vdp/inline.30-c164ad2f-7737-402c-a9e2-ff852fcd11e6"
+        },
+        {
+          "__typename": "DisclaimerModule",
+          "analyticsContext": {
+            "__typename": "AnalyticsContext",
+            "context": "{}",
+            "fingerprint": "disclaimerModule"
+          },
+          "disclaimers": [
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": null,
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Welcome to Sherman Dodge Chrysler Jeep Ram where you will find the largest inventory. All incentives and discounts are applied and are available to all consumers. Residency restrictions apply. Special finance in lieu of rebates for well-qualified buyers. MSRP may not be the price vehicles are sold in the trade area. Dealer sets final price. Pictures may be for illustration purposes only. Prices EXCLUDE tax license title and documentation fee. See dealer for details. $1000 handling fee for out of state. While great effort is made to ensure the accuracy of the information on this site errors do occur so please verify information with dealer.\r\nWe are conveniently located at 7601 N Skokie Blvd. Proudly Serving Skokie IL. We offer More Than Just Friendly Service. Prices EXCLUDE tax license title and documentation fee. See dealer for details $1000 handling fee for out of state. While great effort is made to ensure the accuracy of the information on this site errors do occur so please verify information with dealer.",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Welcome to Sherman Dodge Chrysler Jeep Ram where you will find the largest inventory. All incentives and discounts are applied and are available to all consumers. Residency restrictions apply. Special finance in lieu of rebates for well-qualified buyers. MSRP may not be the price vehicles are sold in the trade area. Dealer sets final price. Pictures may be for illustration purposes only. Prices EXCLUDE tax license title and documentation fee. See dealer for details. $1000 handling fee for out of state. While great effort is made to ensure the accuracy of the information on this site errors do occur so please verify information with dealer.\r\nWe are conveniently located at 7601 N Skokie Blvd. Proudly Serving Skokie IL. We offer More Than Just Friendly Service. Prices EXCLUDE tax license title and documentation fee. See dealer for details $1000 handling fee for out of state. While great effort is made to ensure the accuracy of the information on this site errors do occur so please verify information with dealer."
+              },
+              "label": "Dealer Disclaimer"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": null,
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "The information on vehicles provided in this service is supplied by the seller or other third parties; Cars.com is not responsible for the accuracy of such information. Cars.com provides this service and materials without representations or warranties of any kind, either expressed or implied.",
+                    "textStyle": "medium"
+                  },
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [
+                      {
+                        "__typename": "NavigateInteraction",
+                        "destination": "https://mobile.www.cars.com/about/terms/#warranty"
+                      }
+                    ],
+                    "text": " Click here for more details.",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [
+                  {
+                    "__typename": "InlineLink",
+                    "actionTarget": null,
+                    "analyticsContext": {
+                      "__typename": "AnalyticsContext",
+                      "context": "{\"type\":\"warranty\"}",
+                      "fingerprint": "navigationLink - disclaimerModule"
+                    },
+                    "destinationUrl": "https://mobile.www.cars.com/about/terms/#warranty",
+                    "length": 10,
+                    "location": 294
+                  }
+                ],
+                "text": "The information on vehicles provided in this service is supplied by the seller or other third parties; Cars.com is not responsible for the accuracy of such information. Cars.com provides this service and materials without representations or warranties of any kind, either expressed or implied. Click here for more details."
+              },
+              "label": "Cars.com Disclaimer"
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": null,
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "Bluetooth® is a registered mark of Bluetooth® SIG, Inc. Android Auto™ is a trademark of Google LLC. Apple CarPlay® is a registered trademark of Apple Inc. Burmester is a registered trademark of Burmester Audiosysteme GmbH, Berlin, Germany.",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "Bluetooth® is a registered mark of Bluetooth® SIG, Inc. Android Auto™ is a trademark of Google LLC. Apple CarPlay® is a registered trademark of Apple Inc. Burmester is a registered trademark of Burmester Audiosysteme GmbH, Berlin, Germany."
+              },
+              "label": ""
+            },
+            {
+              "__typename": "DatumDisplay",
+              "displayIcon": null,
+              "displayText": {
+                "__typename": "Text",
+                "textSnippets": [
+                  {
+                    "__typename": "TextSnippet",
+                    "fontColor": "black",
+                    "onClickInteractions": [],
+                    "text": "*Estimated payments are calculated by Cars.com and are for informational purposes only. We’ve estimated your taxes based on your provided ZIP code. These estimates do not include title, registration fees, lien fees, or any other fees that may be imposed by a governmental agency in connection with the sale and financing of the vehicle. Other taxes may apply. They do not represent a financing offer or a guarantee of credit from the seller. Actual terms vary by lender.",
+                    "textStyle": "medium"
+                  }
+                ]
+              },
+              "displayValue": {
+                "__typename": "DisplayValue",
+                "links": [],
+                "text": "*Estimated payments are calculated by Cars.com and are for informational purposes only. We’ve estimated your taxes based on your provided ZIP code. These estimates do not include title, registration fees, lien fees, or any other fees that may be imposed by a governmental agency in connection with the sale and financing of the vehicle. Other taxes may apply. They do not represent a financing offer or a guarantee of credit from the seller. Actual terms vary by lender."
+              },
+              "label": ""
+            }
+          ]
+        }
+      ],
+      "saveListing": {
+        "__typename": "SaveListing",
+        "analyticsContext": {
+          "__typename": "AnalyticsContext",
+          "context": "{\"action\":\"save\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\"}",
+          "fingerprint": "actionElement - saveListing"
+        },
+        "isSaved": false
+      },
+      "shareItem": {
+        "analyticsContext": {
+          "__typename": "AnalyticsContext",
+          "context": "{\"action\":\"shareVehicle\",\"listing_id\":\"c164ad2f-7737-402c-a9e2-ff852fcd11e6\",\"trid\":\"5686a032-5cbb-45b7-bbb5-13120eb4172f\"}",
+          "fingerprint": "actionElement - shareItem"
+        },
+        "imageUrl": "https://platform.cstatic-images.com/in/v2/aa7fa8db-24d7-5c2e-ac98-697c36b1b897/7a527aca-89ea-4c40-a360-08f41265095b/-Z4opeiB3Rggb62aMI6xiNWe7f4.jpg",
+        "messageTitle": "Check out this 2026 Jeep Grand Cherokee at ",
+        "shareUrl": "https://www.cars.com/vehicledetail/c164ad2f-7737-402c-a9e2-ff852fcd11e6/"
+      }
+    }
+  }
+}
